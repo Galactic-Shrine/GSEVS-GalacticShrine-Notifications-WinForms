@@ -12,8 +12,6 @@ Repository: `GSEVS-GalacticShrine-Notifications-WinForms`
 
 Windows Forms adapter for the GSEVS notification module.
 
-**Status:** Pending GSEVS transfer. Source has not been published.
-
 **Project credit:** ⋞Galactic-Shrine⋟.
 
 ## Documentation
