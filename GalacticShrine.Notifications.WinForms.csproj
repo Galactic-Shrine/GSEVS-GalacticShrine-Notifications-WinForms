@@ -1,0 +1,39 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <Nullable>enable</Nullable>
+    <TargetFrameworks>$(FrameworksSystem)</TargetFrameworks>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Product>$(AssemblyName.Replace("GalacticShrine", $(Authors)).Replace(".", " ")) $(Product)</Product>
+    <AssemblyTitle>$(Product)</AssemblyTitle>
+    <AssemblyVersion>1.0.0.10</AssemblyVersion>
+    <FileVersion>$(AssemblyVersion)</FileVersion>
+    <Version>$(AssemblyVersion)</Version>
+    <Configurations>Debug;Patch Correctif;Minor;Major;Release</Configurations>
+    <PackageLicenseFile>LICENSE.md</PackageLicenseFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="..\..\..\LICENSE.md">
+      <Pack>True</Pack>
+      <PackagePath>\</PackagePath>
+    </None>
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\GalacticShrine.Notifications\GalacticShrine.Notifications.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="FormulaireNotificationPersonnalisee.Class.Ref.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormulaireNotificationPersonnalisee.Class.Ref.Designer.cs">
+      <DependentUpon>FormulaireNotificationPersonnalisee.Class.Ref.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Update="FormulaireNotificationPersonnalisee.Class.Ref.resx">
+      <DependentUpon>FormulaireNotificationPersonnalisee.Class.Ref.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+
+</Project>
